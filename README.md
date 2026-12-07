@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/thumbnail.png" alt="EventHub: web dashboard and mobile app" width="720">
+</p>
+
 # event-hub-web
 
 Admin and Organizer dashboard for [EventHub](https://github.com/nguyen-duong-tien-phat/event-hub-DotNet): events and posters, tickets, bookings, sales numbers and users.
